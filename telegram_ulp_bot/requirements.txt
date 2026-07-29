@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+python-dotenv==1.0.0
+httpx
+aiosqlite==0.20.0
+phonenumbers==8.13.40
